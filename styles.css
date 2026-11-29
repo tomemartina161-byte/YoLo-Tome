@@ -5,3 +5,14 @@ body {
   margin: 0;
   padding: 24px;
 }
+body {
+  font-family: "Consolas", "Courier New", monospace;
+  background-color: #e7eeff;
+  color: #000000;
+  margin: 0;
+  padding: 24px;
+}
+
+h1, h2 {
+  color: #002636;
+}
